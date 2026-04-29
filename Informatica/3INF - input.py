@@ -1,0 +1,11 @@
+#3INF - Input
+print("Come ti chiami? ", end="")
+n=input()
+print("Ciao "+n.capitalize()+", benvenut* in 3AI")
+print("Basta cazzeggiare, inizia a programmare!")
+p=len(n)
+print("Il tuo nome è lungo "+str(p)+" caratteri")
+print("Tutto in maiuscolo: "+n.upper(), end="\n")
+print("Tutto in minuscolo: "+n.lower(), end="\n")
+print("Senza spazi inizio-fine: "+n.strip())
+print("Ho trovato "+str(n.count("a"))+" A nel tuo nome")

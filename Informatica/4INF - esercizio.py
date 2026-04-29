@@ -1,0 +1,31 @@
+#4INF - esercizio festa
+print("Quanti invitati? ", end="")
+inv=int(input())
+print(inv,"invitati. Quanti maschi? ", end="")
+m=int(input())
+f=inv-m
+print(m,"maschi e",f,"femmine. Quanti invitati sono minorenni? ", end="")
+min=int(input())
+mag=inv-min
+print(min,"minorenni e",mag,"maggiorenni. Quanti hanno le scarpe della Nike? ", end="")
+nike=int(input())
+print(nike,"con le Nike. Gli altri quali indossano? ", end="")
+sca=input()
+sca=sca.capitalize()
+scarpe=inv-nike
+print(scarpe,"con le",sca,". Quali sono i 3 cibi principali?")
+cibo1=input()
+cibo2=input()
+cibo3=input()
+cibo1=cibo1.capitalize()
+print(cibo1+str(","),cibo2,"e",cibo3,". Quante ne compriamo?")
+c1=int(input())
+c2=int(input())
+c3=int(input())
+print("E i prezzi di ciascuno?")
+pr1=int(input())
+pr2=int(input())
+pr3=int(input())
+prtot=pr1+pr2+pr3
+cibo1=cibo1.lower()
+print(c1,cibo1+str(","),c2,cibo2,"e",c3,cibo3,"per un totale di",prtot,"€.")

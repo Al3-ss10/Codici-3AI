@@ -1,0 +1,1 @@
+{"Brawl Stars": ["Mobile", "Digital", "4", 11, 2018, 1, "Shooter", "yes", 8, "New", "Brawl Stars"], "Clas Royale": ["Mobile", "Digital", "Supercell", 7, 2017, 0.0, "Pvp", "yes", 2, "New", "Clas Royale"]}

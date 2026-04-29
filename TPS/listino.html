@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listino - Sul Tetto</title>
+    <style>
+        #titolomini{
+            text-align:center;
+        }
+        #menu a{
+            color: yellow;
+            background-color: black;
+            font-size: 20px;
+            text-decoration: none;
+        }
+        #menu{
+            background-color: gray;
+            text-align: center;
+            padding:5px;
+        }
+        table{
+            padding:5px;
+            margin:5px auto;
+            border: solid 3px gray;
+        }
+        thead td{
+            background-color: white;
+        }
+        tr:nth-child(odd){
+            background-color:lightgrey;
+        }
+    </style>
+</head>
+<body>
+    <div id="titolomini">
+        <img src="Screenshot 2025-10-28 101455.png"></img>
+    </div>
+        <div id="menu">
+            <a href="index.html">Home</a>
+            <a href="piatti.html">Piatti</a>
+            <a href="#">Location</a>
+            <a href="listino.html">Listino</a>
+            <a href="#">Contatti</a>
+        </div>
+        <div id="contenuto">
+            <table>
+                <thead style="background-color: white;">
+                    <td>Descrizione</td>
+                    <td>Prezzo</td>
+                    <td>Allergeni</td>
+                </thead>
+                <tr>
+                    <td>Carbonara</td>
+                    <td>10€</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>Supplì</td>
+                    <td>11€</td>
+                    <td>Sì</td>
+                </tr>
+                <tr>
+                    <td>Trapizzino</td>
+                    <td>8€</td>
+                    <td>Sì</td>
+                </tr>
+            </table>
+        </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+import random
+d1=random.randint(1,6)
+d2=random.randint(1,6)
+d3=random.randint(1,6)
+print(f"Al giocatore sono usciti {d1}, {d2} e {d3}! La loro somma è {d1+d2+d3}")
+d4=random.randint(1,6)
+d5=random.randint(1,6)
+d6=random.randint(1,6)
+print(f"Al computer sono usciti {d4}, {d5} e {d6}! La loro somma è {d4+d5+d6}")
+if d1+d2+d3>d4+d5+d6: print("Ha vinto il giocatore!")
+else: print("Ha vinto il computer!")
